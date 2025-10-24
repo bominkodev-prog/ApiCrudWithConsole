@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiCrudWithConsole", "ApiCrudWithConsole\ApiCrudWithConsole.csproj", "{BFF5AD38-C592-4A4F-94C4-BAE83ED6C271}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowFormCrud", "WindowFormCrud\WindowFormCrud.csproj", "{549ACC45-13EE-4652-918A-1C1EC6F201EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFF5AD38-C592-4A4F-94C4-BAE83ED6C271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFF5AD38-C592-4A4F-94C4-BAE83ED6C271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFF5AD38-C592-4A4F-94C4-BAE83ED6C271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFF5AD38-C592-4A4F-94C4-BAE83ED6C271}.Release|Any CPU.Build.0 = Release|Any CPU
+		{549ACC45-13EE-4652-918A-1C1EC6F201EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{549ACC45-13EE-4652-918A-1C1EC6F201EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{549ACC45-13EE-4652-918A-1C1EC6F201EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{549ACC45-13EE-4652-918A-1C1EC6F201EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {509C1901-CD75-4040-9564-436EFBFD7285}
+	EndGlobalSection
+EndGlobal
